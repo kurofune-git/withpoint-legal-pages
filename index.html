@@ -164,7 +164,7 @@
 <thead><tr><th>委託先</th><th>主な所在国</th><th>委託内容</th><th>提供される情報の範囲</th></tr></thead><tbody>
 <tr><td>Supabase（データベース・認証基盤）</td><td>シンガポール（バックエンドインフラはAWS等のクラウドリージョンを利用）</td><td>データベース・認証・ストレージ・サーバーレス機能の提供</td><td>登録情報、プロフィール情報、ピン・共有に関する情報、位置情報、通報・ブロック履歴等、本サービスが保持する個人データ全般</td></tr>
 <tr><td>Amazon Web Services（AWS）</td><td>米国その他AWSが提供するリージョン所在国</td><td>クラウドインフラ（Supabase等の基盤として利用）</td><td>上記に同じ（Supabase経由で保存されるデータ）</td></tr>
-<tr><td>Google LLC（Google Maps Platform）</td><td>米国</td><td>地図表示・位置情報関連機能の提供</td><td>位置情報、プロフィール情報の一部</td></tr>
+<tr><td>Google LLC（Google Maps Platform）</td><td>米国</td><td>地図の表示</td><td>表示している地図の範囲（位置情報を含みます）、IPアドレス・端末情報</td></tr>
 <tr><td>Google LLC（Google AdMob）</td><td>米国</td><td>広告の配信・最適化（広告SDK）</td><td>広告識別子（iOSではトラッキングを許可した場合に限ります。第5章）、IPアドレス・端末情報、広告の表示・クリック等の操作情報。端末の位置情報（GPS等）は提供していません</td></tr>
 <tr><td>650 Industries, Inc.（Expo）</td><td>米国</td><td>プッシュ通知の配信</td><td>プッシュ通知用のトークン、通知の宛先、送信者のニックネームを含む通知文（メッセージの本文は含みません）</td></tr>
 </tbody></table></div>
@@ -198,7 +198,7 @@
 <ul>
 <li>Google AdMob（Google LLC。米国）：広告配信・広告効果の計測。送信される情報：広告識別子（IDFA／広告ID。iOSではトラッキングを許可した場合に限ります）、端末情報、IPアドレス、広告表示・クリック履歴。当方は、AdMobに端末の位置情報（GPS等）を渡していません。ただし、Google社は、IPアドレスからおおよその地域を推定することがあります。
 </li>
-<li>Google Maps Platform（Google LLC。米国）：地図の表示、場所の検索、場所の写真の表示。送信される情報：検索した語句、検索・表示する場所の緯度経度、表示している地図の範囲、IPアドレス等の通信に必要な情報。
+<li>Google Maps Platform（Google LLC。米国）：地図の表示。送信される情報：表示している地図の範囲（緯度経度）、IPアドレス等の通信に必要な情報。
 </li>
 <li>Expo（650 Industries, Inc.。米国）：プッシュ通知の配信。送信される情報：プッシュ通知用のトークン、通知の宛先、送信者のニックネームを含む通知文。メッセージの本文は送信しません。
 </li>
