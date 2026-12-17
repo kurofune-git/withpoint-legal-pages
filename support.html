@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WithPoint サポート</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #2563eb;
+    --note-bg: #fff8e6;
+    --note-border: #e8c468;
+    --draft-bg: #fde8e8;
+    --draft-border: #d9534f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --fg: #e6e6e6;
+      --muted: #a0a0a0;
+      --border: #333333;
+      --accent: #7aa2ff;
+      --note-bg: #332b12;
+      --note-border: #8a6d1f;
+      --draft-bg: #3a1f1f;
+      --draft-border: #b35a56;
+    }
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid var(--border); padding-bottom: 0.75rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; border-left: 4px solid var(--accent); padding-left: 0.6rem; }
+  h3 { font-size: 1rem; margin-top: 1.5rem; color: var(--muted); }
+  p, li { font-size: 0.95rem; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.85rem; }
+  th, td { border: 1px solid var(--border); padding: 0.5rem; text-align: left; vertical-align: top; }
+  th { background: rgba(127,127,127,0.08); }
+  .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .note {
+    background: var(--note-bg);
+    border: 1px solid var(--note-border);
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    margin: 1rem 0;
+    font-size: 0.85rem;
+  }
+  .draft-banner {
+    background: var(--draft-bg);
+    border: 2px solid var(--draft-border);
+    border-radius: 6px;
+    padding: 1rem 1.1rem;
+    margin: 0 0 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .draft-banner p { margin: 0.35rem 0; font-weight: 400; font-size: 0.85rem; }
+  .placeholder { font-style: italic; }
+  .draft-memo {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .draft-memo h2 { font-size: 0.95rem; border-left: 4px solid var(--draft-border); color: var(--fg); }
+  .draft-memo ol { padding-left: 1.2rem; }
+  .draft-memo li { font-size: 0.8rem; margin-bottom: 0.35rem; }
+  nav.pagenav { font-size: 0.85rem; margin-bottom: 1.5rem; }
+  footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<nav class="pagenav"><a href="index.html">プライバシーポリシー</a> ／ <a href="terms.html">利用規約</a> ／ <a href="tokushoho.html">特定商取引法に基づく表記</a> ／ <a href="support.html">サポート</a></nav>
+
+<h1>WithPoint サポート</h1>
+<p>WithPoint をご利用いただき、ありがとうございます。<br>ご質問・不具合のご報告・ご要望は、次の方法でお問い合わせください。</p>
+
+<h2>お問い合わせ</h2>
+<ul>
+<li><strong>アプリから</strong>：マイページ → 設定 →「お問い合わせ」（ログインが必要です。ログインできない場合は、下のメールでお問い合わせください）</li>
+<li><strong>メールで</strong>：<a href="mailto:kurofune.dev@gmail.com">kurofune.dev@gmail.com</a>
+<ul>
+<li>件名に「WithPoint」と入れてください。</li>
+<li>不具合のご報告は、端末の機種・iOS のバージョン・アプリのバージョン・起きたことを、分かる範囲で書いていただけると、早く調べられます。</li>
+</ul></li>
+</ul>
+<p>返信は、原則として3営業日以内にいたします。</p>
+
+<h2>よくあるご質問</h2>
+<h3>友達を追加するには？</h3>
+<p>友達の画面から、QRコードを読み取るか、招待リンク・招待コードを送ってください。相手が承認すると友達になります。ユーザーを検索して追加する機能はありません。</p>
+<h3>自分の現在地は、誰に見えますか？</h3>
+<p>初期設定では、誰にも共有していません。マイページ → 設定 →「現在地の共有」で、友達ごとに「正確な位置」「ぼかして共有」「最後の位置で固定」「共有しない(停止)」を選べます。現在地を取得するのは、アプリを開いている間だけです。</p>
+<h3>不快な投稿やメッセージを受け取りました</h3>
+<p>投稿の「…」、またはチャットの相手・グループのメンバーのメニューから「通報」してください。運営が内容を確認し、利用規約に違反する場合は、投稿の削除や利用停止などの対応をします。相手をブロックすることもできます。身の危険を感じる場合は、ためらわずに警察にご相談ください。</p>
+<h3>広告が不適切です</h3>
+<p>広告についている旗のマーク（「広告を報告」）からお知らせください。旗のマークが無い広告（「PR」と表示されている広告など）は、マイページ → 設定 →「お問い合わせ」またはメールで、広告が表示された画面と内容をお知らせください。</p>
+<h3>退会（アカウントの削除）をしたい</h3>
+<p>マイページ → 設定 →「アカウント削除」から、いつでも削除できます。削除した情報の扱いは、<a href="index.html">プライバシーポリシー</a>第9章をご覧ください。<br>ログインできなくなった場合は、登録したメールアドレスから kurofune.dev@gmail.com にご連絡ください。ご本人の確認のうえで削除します。</p>
+<h3>パスワードを忘れました</h3>
+<p>ログイン画面の「パスワードを忘れた方」から、再設定のメールを送れます。</p>
+<h3>未成年の子どもの利用について（保護者の方へ）</h3>
+<p>18歳未満の方は、保護者の同意を得てご利用いただくことになっています。保護者の方は、お子さまのアカウントの利用停止・共有の停止・削除などを、kurofune.dev@gmail.com に求めることができます（利用規約第4条4項）。</p>
+
+<h2>規約など</h2>
+<ul>
+<li><a href="terms.html">利用規約</a></li>
+<li><a href="index.html">プライバシーポリシー</a></li>
+<li><a href="tokushoho.html">特定商取引法に基づく表記</a></li>
+</ul>
+<p>運営：Kurofune</p>
+
+<h2 lang="en">WithPoint Support (English)</h2>
+<div lang="en">
+<p>Thank you for using WithPoint.</p>
+<h3>Contact us</h3>
+<ul>
+<li>In the app: My Page &gt; Settings &gt; Contact us (sign-in required; if you cannot sign in, please email us)</li>
+<li>Email: <a href="mailto:kurofune.dev@gmail.com">kurofune.dev@gmail.com</a> (please include &quot;WithPoint&quot; in the subject, and your device model, iOS version and app version for bug reports)</li>
+<li>We usually reply within 3 business days.</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><em>How do I add friends?</em> Scan a QR code or send an invite link or code from the friends screen. You become friends after the other person accepts. There is no user search.</li>
+<li><em>Who can see my location?</em> Nobody by default. In My Page &gt; Settings &gt; Location sharing, choose &quot;Exact location&quot;, &quot;Blurred&quot;, &quot;Frozen at last spot&quot;, or &quot;Off (stopped)&quot; for each friend. Location is only used while the app is open.</li>
+<li><em>I received inappropriate content.</em> Use &quot;Report&quot; from the &quot;…&quot; menu on a post, or from the menu for a chat partner or group member. We review reports and may remove content or suspend users who violate the Terms of Use. You can also block users. If you feel in danger, contact the police.</li>
+<li><em>An ad is inappropriate.</em> Tap the flag icon (&quot;Report ad&quot;) on the ad. For ads without a flag (such as those marked &quot;PR&quot;), tell us via Contact us or email, with the screen and what the ad showed.</li>
+<li><em>How do I delete my account?</em> My Page &gt; Settings &gt; Delete account. If you cannot sign in, email us from your registered address.</li>
+<li><em>Parents and guardians:</em> Users under 18 need consent from a parent or guardian. You can ask us to suspend or delete your child&#39;s account at kurofune.dev@gmail.com.</li>
+</ul>
+<p><a href="terms.html">Terms of Use</a> / <a href="index.html">Privacy Policy</a> / <a href="tokushoho.html">Specified Commercial Transactions Act notice</a></p>
+<p>Operated by Kurofune</p>
+</div>
+
+<footer>
+<p>関連ページ：<a href="index.html">プライバシーポリシー</a> ／ <a href="terms.html">利用規約</a> ／ <a href="tokushoho.html">特定商取引法に基づく表記</a> ／ <a href="support.html">サポート</a></p>
+</footer>
+</body>
+</html>
